@@ -333,7 +333,7 @@ Natours-Tour-Booking-Platform/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/nooody2005/Natours-Tour-Booking-Platform.git
 ```
 
 ### 2️⃣ Navigate to the Project Directory
